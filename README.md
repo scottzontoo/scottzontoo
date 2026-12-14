@@ -1,8 +1,8 @@
 # Scott Larry
 
-**Full-stack software engineer in Ghana** · [LinkedIn](https://www.linkedin.com/in/nakpan-israel-joseph/) · [Project portfolio](https://www.linkedin.com/in/nakpan-israel-joseph/details/projects/)
+**Full-stack software engineer in Ghana** · [LinkedIn](https://www.linkedin.com/in/nakpan-israel-joseph/) · [Project directory](#project-directory)
 
-I build web, mobile and desktop software. I like the problems that show up between systems: a payment has cleared but the order is still pending, a customer has two accounts for the same phone number, or a ticket scanner has lost its connection at the gate.
+I build web, mobile and desktop software at NIJVERSE and work as a software engineer and team lead at NETSEC. I like the problems that show up between systems: a payment has cleared but the order is still pending, a customer has two accounts for the same phone number, or a ticket scanner has lost its connection at the gate.
 
 ## Code to explore
 
@@ -17,6 +17,18 @@ I build web, mobile and desktop software. I like the problems that show up betwe
 | [SparkGlim](https://sparkglim.net) | Connected ticket purchases, mobile money payments and QR check-in across web, mobile and desktop clients. Built a white-label API for organisers using their own sites. |
 | [Lalid Live](https://lalidlive.com) | Built a concert checkout for individual tickets and group tables. The ticketing service supplies prices and availability, verifies payment and issues tickets. |
 | MassData | Built order and messaging APIs for mobile data bundles and bulk SMS. Customers can track fulfilment after payment. |
+
+## Project directory
+
+The [full project list on LinkedIn](https://www.linkedin.com/in/nakpan-israel-joseph/details/projects/) covers my contributions. Some are prototypes or client work, so the source code is not public.
+
+- **Client work:** Blacko Tribe (fan registration and subscriptions), Lalid Live (concert ticketing), MassData (mobile data and bulk SMS).
+- **Event operations:** SparkGlim web, Creator App, User App, Desktop, White Label, ChatGPT and Codex integration, SEVA elections, Campus Fest.
+- **Developer tools and automation:** VidDown API and mobile client, MassData SMS and Voice API, MassData AI Tools, ZySend and the Telegram Learning Bot.
+- **Commerce and publishing:** NIJVERSE web platform, NIJVERSE Campus, NIJVERSE Shop, Adpeen, Kaapapa and the Flight Search & Booking System.
+- **Payments and marketplace concepts:** EcoTrustFund, Intercom Ghana and the Campus Trading Platform.
+- **Games and rewards:** PrizePool, AfroPrize, Vybpal and Pawatip.
+- **Demos and exercises:** Hosti, Election Simulator, Quadratic Equation Solver and Python Calculator.
 
 ## Tools I use
 
