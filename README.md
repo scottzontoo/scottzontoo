@@ -15,7 +15,7 @@ I like the problems that show up between systems: a payment has cleared but the 
 
 | Project | What I worked on |
 | --- | --- |
-| [EcoTrustFund](https://ecotrustfund.com) | I built a prototype that lets one account buy and sell while keeping available funds separate from pending payments. I participated in the [2026 MoMo FinTech Lab](https://www.linkedin.com/feed/update/urn:li:activity:7538286909761122304/). |
+| [EcoTrustFund](https://ecotrustfund.com) | I built EcoTrustFund, a payment protection product that lets people buy and sell from one account. It separates available funds from pending payments and records pickup and delivery evidence. I participated in the [2026 MoMo FinTech Lab](https://www.linkedin.com/feed/update/urn:li:activity:7538286909761122304/). |
 | [SparkGlim](https://sparkglim.net) | Connected ticket purchases, mobile money payments and QR check-in across web, mobile and desktop clients. Built a white-label API for organisers using their own sites. |
 | [Lalid Live](https://lalidlive.com) | Built a concert checkout for individual tickets and group tables. The ticketing service supplies prices and availability, verifies payment and issues tickets. |
 | MassData | Built order and messaging APIs for mobile data bundles and bulk SMS. Customers can track fulfilment after payment. |
@@ -28,7 +28,7 @@ The [full project list on LinkedIn](https://www.linkedin.com/in/nakpan-israel-jo
 - **Event operations:** SparkGlim web, Creator App, User App, Desktop, White Label, ChatGPT and Codex integration, SEVA elections, Campus Fest.
 - **Developer tools and automation:** VidDown API and mobile client, MassData SMS and Voice API, MassData AI Tools, ZySend and the Telegram Learning Bot.
 - **Commerce and publishing:** NIJVERSE web platform, NIJVERSE Campus, NIJVERSE Shop, Adpeen, Kaapapa and the Flight Search & Booking System.
-- **Payments and marketplace concepts:** EcoTrustFund, Intercom Ghana and the Campus Trading Platform.
+- **Payments and marketplaces:** EcoTrustFund (payment protection), Intercom Ghana (concept) and the Campus Trading Platform (concept).
 - **Games and rewards:** PrizePool, AfroPrize, Vybpal and Pawatip.
 - **Demos and exercises:** Hosti, Election Simulator, Quadratic Equation Solver and Python Calculator.
 
