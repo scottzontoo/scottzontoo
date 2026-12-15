@@ -2,7 +2,9 @@
 
 **Full-stack software engineer in Ghana** · [LinkedIn](https://www.linkedin.com/in/nakpan-israel-joseph/) · [Project directory](#project-directory)
 
-I build web, mobile and desktop software at NIJVERSE and work as a software engineer and team lead at NETSEC. I like the problems that show up between systems: a payment has cleared but the order is still pending, a customer has two accounts for the same phone number, or a ticket scanner has lost its connection at the gate.
+I build web, mobile and desktop software at NIJVERSE. I’ve worked on SparkGlim since 2025. From 2022 to 2023, I was a software engineer and team lead at NETSEC (formerly Pythoners).
+
+I like the problems that show up between systems: a payment has cleared but the order is still pending, a customer has two accounts for the same phone number, or a ticket scanner has lost its connection at the gate.
 
 ## Code to explore
 
@@ -13,7 +15,7 @@ I build web, mobile and desktop software at NIJVERSE and work as a software engi
 
 | Project | What I worked on |
 | --- | --- |
-| [EcoTrustFund](https://ecotrustfund.com) | Prototyped a payment flow in which one account can buy and sell. The order determines the user’s role, and the balance distinguishes spendable money from protected purchases and pending sales. Our team [placed fourth at the 2026 MoMo FinTech Lab National Demo Day](https://www.linkedin.com/feed/update/urn:li:activity:7538286909761122304/). |
+| [EcoTrustFund](https://ecotrustfund.com) | I built a prototype that lets one account buy and sell while keeping available funds separate from pending payments. I participated in the [2026 MoMo FinTech Lab](https://www.linkedin.com/feed/update/urn:li:activity:7538286909761122304/). |
 | [SparkGlim](https://sparkglim.net) | Connected ticket purchases, mobile money payments and QR check-in across web, mobile and desktop clients. Built a white-label API for organisers using their own sites. |
 | [Lalid Live](https://lalidlive.com) | Built a concert checkout for individual tickets and group tables. The ticketing service supplies prices and availability, verifies payment and issues tickets. |
 | MassData | Built order and messaging APIs for mobile data bundles and bulk SMS. Customers can track fulfilment after payment. |
